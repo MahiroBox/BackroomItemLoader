@@ -35,7 +35,7 @@
 
 ## 4. 示例项目
 
-[**BackroomCustomItemMod**](github.com/MahiroBox/BackroomCustomItemMod)
+[**BackroomCustomItemMod**](https://github.com/MahiroBox/BackroomCustomItemMod)
 
 ## 5. 打包与加载
 
