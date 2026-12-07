@@ -1,1 +1,1 @@
-require("etb_loader").init()
+require("loader").start()
