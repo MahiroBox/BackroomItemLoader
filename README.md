@@ -24,3 +24,5 @@
 ## 致谢
 
 - 徽章来自 [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges)
+- 运行环境 [UE4SS-RE/RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS)
+- 游戏资产分析 [FabianFG/CUE4Parse](https://github.com/FabianFG/CUE4Parse)
