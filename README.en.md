@@ -24,3 +24,5 @@ Want to make your own item mod? Read the [Development Guide (DEV.en.md)](DEV.en.
 ## Acknowledgements
 
 - Badges from [Ileriayo/markdown-badges](https://github.com/Ileriayo/markdown-badges)
+- Runs on [UE4SS-RE/RE-UE4SS](https://github.com/UE4SS-RE/RE-UE4SS)
+- Game asset analysis [FabianFG/CUE4Parse](https://github.com/FabianFG/CUE4Parse)
